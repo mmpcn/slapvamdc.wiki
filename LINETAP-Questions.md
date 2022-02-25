@@ -2,7 +2,7 @@ Open questions about LineTAP and VAMDCXSAMS Mapping
 
 
 1 - Wavelength: Does the value returned by VAMDC is always Angstrom 
-in Vacuum?Do we need to process the values in RadTransWavelengthAirToVac, 
+in Vacuum? Do we need to process the values in RadTransWavelengthAirToVac, 
 Vacuum, Unit ?
 
 2 - State Energy (upper/lower) Need a definition for the zero point of energy 
@@ -19,4 +19,9 @@ Databases for example)?
 5 - Wavelength error: example how to convert VAMDC error type to one value?
 (Accuracy, AccuracyType, AccuracyConfidence,AccuracyRelative). Is the Accuracy
 value enough?
+
+6 - Oscillator Strength, Weighted Oscillator Strength, Einstein A: Do we need
+all, or would just one value (Einstein A?) be enough?
+
+
 
