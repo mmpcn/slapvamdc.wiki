@@ -23,5 +23,6 @@ value enough?
 6 - Oscillator Strength, Weighted Oscillator Strength, Einstein A: Do we need
 all, or would just one value (Einstein A?) be enough?
 
-
-
+7 - Are there sufficient use cases for upper_state_configuration and
+lower_state_configuration?  It seems terribly tricky to write this, and
+so I'd suspect most people would leave these null anyway?
