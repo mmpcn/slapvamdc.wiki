@@ -3,7 +3,7 @@ Open questions about LineTAP and VAMDCXSAMS Mapping
 
 1 - Wavelength: Does the value returned by VAMDC is always Angstrom 
 in Vacuum? Do we need to process the values in RadTransWavelengthAirToVac, 
-Vacuum, Unit ?
+Vacuum, Unit ? XSAMS file returned from VAMDC can also contain frequencies.
 
 2 - State Energy (upper/lower) Need a definition for the zero point of energy 
 and relation to the state energy value to the zero point of energy. Do we really 
